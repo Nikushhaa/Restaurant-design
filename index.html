@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakartvelo Kitchen – Traditional Georgian Cuisine</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: elegant serif + refined sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header id="header">
+    <div id="logo">
+      <span id="logoSymbol">✦</span>
+      <div id="logoText">
+        <span id="logoMain">Sakartvelo</span>
+        <span id="logoSub">K I T C H E N</span>
+      </div>
+    </div>
+
+    <nav id="nav">
+      <ul id="navList">
+        <li><a href="#home" class="navLink">Home</a></li>
+        <li><a href="#menu" class="navLink">Menu</a></li>
+        <li><a href="#about" class="navLink">About</a></li>
+        <li><a href="#gallery" class="navLink">Gallery</a></li>
+        <li><a href="#contact" class="navLink">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Mobile hamburger button -->
+    <button id="menuToggle" aria-label="Toggle menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <div id="mobileNav">
+    <button id="closeNav" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <ul id="mobileNavList">
+      <li><a href="#home" class="mobileNavLink">Home</a></li>
+      <li><a href="#menu" class="mobileNavLink">Menu</a></li>
+      <li><a href="#about" class="mobileNavLink">About</a></li>
+      <li><a href="#gallery" class="mobileNavLink">Gallery</a></li>
+      <li><a href="#reservation" class="mobileNavLink">Reserve</a></li>
+      <li><a href="#contact" class="mobileNavLink">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="home">
+    <div id="heroOverlay"></div>
+    <div id="heroContent">
+      <p id="heroEyebrow">Est. 1994 · Tbilisi, Georgia</p>
+      <h1 id="heroTitle">Traditional<br /><em>Georgian Cuisine</em></h1>
+      <p id="heroSubtitle">Where ancient recipes meet soulful hospitality — every dish tells a story of mountains, wine, and warmth.</p>
+      <div id="heroBtns">
+        <a href="#menu" class="btn1">Explore Menu</a>
+        <a href="#reservation" class="btn2">Reserve a Table</a>
+      </div>
+    </div>
+    <div id="heroScroll">
+      <span>Scroll</span>
+      <div id="scrollLine"></div>
+    </div>
+  </section>
+
+  <!-- ===================== MENU SECTION ===================== -->
+  <section id="menu">
+    <div class="sectionInner">
+      <div class="sectionHeader">
+        <span class="sectionTag">Our Menu</span>
+        <h2 class="sectionTitle">A Feast for the Soul</h2>
+        <p class="sectionDesc">Every dish prepared with recipes passed down through generations, using fresh local ingredients and age-old Georgian spices.</p>
+      </div>
+
+      <!-- Menu Category Tabs -->
+      <div id="menuTabs">
+        <button class="tabBtn active" data-category="all">All</button>
+        <button class="tabBtn" data-category="bread">Bread & Cheese</button>
+        <button class="tabBtn" data-category="main">Main Dishes</button>
+        <button class="tabBtn" data-category="vegetarian">Vegetarian</button>
+        <button class="tabBtn" data-category="dessert">Desserts</button>
+      </div>
+
+      <div id="menuGrid">
+
+        <!-- 1 Khachapuri -->
+        <div class="menuItem" data-category="bread">
+          <div class="menuImg">
+            <img src="adjaruli khachapuri.jpg" alt="Khachapuri" loading="lazy" />
+            <span class="menuBadge">Signature</span>
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Adjaruli Khachapuri</h3>
+              <span class="menuPrice">₾18</span>
+            </div>
+            <p class="menuDesc">Boat-shaped bread filled with melted Sulguni cheese, topped with a fresh egg and butter. The crown jewel of Georgian cuisine.</p>
+            <div class="menuTags"><span>Vegetarian</span><span>Signature</span></div>
+          </div>
+        </div>
+
+        <!-- 2 Khinkali -->
+        <div class="menuItem" data-category="main">
+          <div class="menuImg">
+            <img src="khinkali.webp" alt="Khinkali" loading="lazy" />
+            <span class="menuBadge">Popular</span>
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Khinkali</h3>
+              <span class="menuPrice">₾14</span>
+            </div>
+            <p class="menuDesc">Juicy Georgian dumplings filled with spiced minced meat and herbs, twisted into their iconic knot shape. Served 5 per portion.</p>
+            <div class="menuTags"><span>Meat</span><span>Popular</span></div>
+          </div>
+        </div>
+
+        <!-- 3 Lobio -->
+        <div class="menuItem" data-category="vegetarian">
+          <div class="menuImg">
+            <img src="lobio_2.jpg" alt="Lobio" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Lobio</h3>
+              <span class="menuPrice">₾12</span>
+            </div>
+            <p class="menuDesc">Slow-cooked red beans with walnuts, coriander, fenugreek, and garlic. Served in a clay pot with mchadi cornbread.</p>
+            <div class="menuTags"><span>Vegan</span><span>Traditional</span></div>
+          </div>
+        </div>
+
+        <!-- 4 Mtsvadi -->
+        <div class="menuItem" data-category="main">
+          <div class="menuImg">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Mtsvadi" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Mtsvadi</h3>
+              <span class="menuPrice">₾24</span>
+            </div>
+            <p class="menuDesc">Traditional Georgian shashlik — succulent pork skewers marinated in pomegranate juice and grilled over vine charcoal.</p>
+            <div class="menuTags"><span>Meat</span><span>Grilled</span></div>
+          </div>
+        </div>
+
+        <!-- 5 Pkhali -->
+        <div class="menuItem" data-category="vegetarian">
+          <div class="menuImg">
+            <img src="pkhali-platter_.jpg" alt="Pkhali" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Pkhali Platter</h3>
+              <span class="menuPrice">₾15</span>
+            </div>
+            <p class="menuDesc">A colorful assortment of spinach, beet, and green bean rolls blended with walnuts and aromatic Georgian spices. Topped with pomegranate seeds.</p>
+            <div class="menuTags"><span>Vegan</span><span>Starter</span></div>
+          </div>
+        </div>
+
+        <!-- 6 Chakhokhbili -->
+        <div class="menuItem" data-category="main">
+          <div class="menuImg">
+            <img src="chakhokhbili-gnta.webp" alt="Chakhokhbili" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Chakhokhbili</h3>
+              <span class="menuPrice">₾20</span>
+            </div>
+            <p class="menuDesc">A rich, slow-braised chicken stew with tomatoes, onions, fresh herbs, and Georgian spices. Deep in flavor and warming to the soul.</p>
+            <div class="menuTags"><span>Poultry</span><span>Stew</span></div>
+          </div>
+        </div>
+
+        <!-- 7 Badrijani Nigvzit -->
+        <div class="menuItem" data-category="vegetarian">
+          <div class="menuImg">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80" alt="Badrijani" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Badrijani Nigvzit</h3>
+              <span class="menuPrice">₾13</span>
+            </div>
+            <p class="menuDesc">Pan-fried eggplant rolls filled with a creamy walnut-garlic paste, garnished with pomegranate and fresh herbs.</p>
+            <div class="menuTags"><span>Vegan</span><span>Starter</span></div>
+          </div>
+        </div>
+
+        <!-- 8 Satsivi -->
+        <div class="menuItem" data-category="main">
+          <div class="menuImg">
+            <img src="Satsivi.webp" alt="Satsivi" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Satsivi</h3>
+              <span class="menuPrice">₾22</span>
+            </div>
+            <p class="menuDesc">Poached chicken in a velvety walnut sauce seasoned with cinnamon, cloves, coriander, and saffron. A festive Georgian classic.</p>
+            <div class="menuTags"><span>Poultry</span><span>Festive</span></div>
+          </div>
+        </div>
+
+        <!-- 9 Churchkhela -->
+        <div class="menuItem" data-category="dessert">
+          <div class="menuImg">
+            <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400&q=80" alt="Churchkhela" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Churchkhela</h3>
+              <span class="menuPrice">₾8</span>
+            </div>
+            <p class="menuDesc">The Georgian "Snickers" — walnuts or hazelnuts threaded on string and dipped in thickened grape must. A centuries-old energy-giving sweet.</p>
+            <div class="menuTags"><span>Dessert</span><span>Traditional</span></div>
+          </div>
+        </div>
+
+        <!-- 10 Ojakhuri -->
+        <div class="menuItem" data-category="main">
+          <div class="menuImg">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" alt="Ojakhuri" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Ojakhuri</h3>
+              <span class="menuPrice">₾21</span>
+            </div>
+            <p class="menuDesc">A hearty family-style dish of fried pork and potatoes cooked together with Georgian spices and fresh herbs in a sizzling pan.</p>
+            <div class="menuTags"><span>Meat</span><span>Family Style</span></div>
+          </div>
+        </div>
+
+        <!-- 11 Imeruli Khachapuri -->
+        <div class="menuItem" data-category="bread">
+          <div class="menuImg">
+            <img src="xachapuri-imeruli.jpg" alt="Imeruli Khachapuri" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Imeruli Khachapuri</h3>
+              <span class="menuPrice">₾14</span>
+            </div>
+            <p class="menuDesc">Round flatbread stuffed with mild Imeruli cheese. Simpler and more subtle than its Adjaruli cousin, yet equally irresistible.</p>
+            <div class="menuTags"><span>Vegetarian</span><span>Classic</span></div>
+          </div>
+        </div>
+
+        <!-- 12 Tklapi Dessert -->
+        <div class="menuItem" data-category="dessert">
+          <div class="menuImg">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Dessert" loading="lazy" />
+          </div>
+          <div class="menuBody">
+            <div class="menuTop">
+              <h3 class="menuName">Pelamushi</h3>
+              <span class="menuPrice">₾9</span>
+            </div>
+            <p class="menuDesc">A luscious grape must pudding thickened with flour, served with crushed walnuts and topped with a drizzle of honey. Autumnal comfort in a bowl.</p>
+            <div class="menuTags"><span>Dessert</span><span>Seasonal</span></div>
+          </div>
+        </div>
+
+      </div><!-- end menuGrid -->
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about">
+    <div class="sectionInner aboutInner">
+      <div id="aboutImg">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Restaurant interior" />
+        <div id="aboutImgAccent"></div>
+        <div id="aboutStat">
+          <span id="statNum">30+</span>
+          <span id="statLabel">Years of Tradition</span>
+        </div>
+      </div>
+      <div id="aboutText">
+        <span class="sectionTag">Our Story</span>
+        <h2 class="sectionTitle">Where Georgia<br /><em>Comes to the Table</em></h2>
+        <p class="aboutPara">Georgian cuisine is one of the world's most distinctive culinary traditions — shaped by the Silk Road, the Caucasus mountains, and centuries of winemaking culture. It is a cuisine of abundance, warmth, and sharing: the <em>supra</em>, the Georgian feast, is never just about food, but about bringing people together.</p>
+        <p class="aboutPara">Sakartvelo Kitchen was founded in 1994 by Chef Nino Beridze with one mission: to bring the authentic flavors of her grandmother's village kitchen to the city table. Every recipe is a living memory — adjusted over decades, but never compromised.</p>
+        <div id="aboutFeatures">
+          <div class="feature">
+            <i class="fas fa-leaf"></i>
+            <div>
+              <h4>Locally Sourced</h4>
+              <p>Fresh herbs, vegetables, and dairy from Georgian farms.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <i class="fas fa-wine-glass-alt"></i>
+            <div>
+              <h4>Natural Wine</h4>
+              <p>The world's oldest wine region, straight to your glass.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <i class="fas fa-fire"></i>
+            <div>
+              <h4>Wood-Fired Cooking</h4>
+              <p>Traditional tone oven and charcoal give dishes their soul.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY SECTION ===================== -->
+  <section id="gallery">
+    <div class="sectionInner">
+      <div class="sectionHeader">
+        <span class="sectionTag">Gallery</span>
+        <h2 class="sectionTitle">A Visual Feast</h2>
+      </div>
+      <div id="galleryGrid">
+        <div class="galleryItem large" data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant ambiance" loading="lazy" />
+          <div class="galleryOverlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="galleryItem" data-src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&q=85">
+          <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&q=80" alt="Khachapuri" loading="lazy" />
+          <div class="galleryOverlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="galleryItem" data-src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=800&q=85">
+          <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&q=80" alt="Khinkali" loading="lazy" />
+          <div class="galleryOverlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="galleryItem" data-src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=85">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Mtsvadi" loading="lazy" />
+          <div class="galleryOverlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="galleryItem tall" data-src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=85">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&q=80" alt="Dining setting" loading="lazy" />
+          <div class="galleryOverlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="galleryItem" data-src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&q=85">
+          <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80" alt="Vegetarian dish" loading="lazy" />
+          <div class="galleryOverlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox overlay for zoom -->
+    <div id="lightbox">
+      <button id="lightboxClose"><i class="fas fa-times"></i></button>
+      <img id="lightboxImg" src="" alt="Zoomed image" />
+    </div>
+  </section>
+
+  <!-- ===================== RESERVATION SECTION ===================== -->
+  <section id="reservation">
+    <div id="reservationBg"></div>
+    <div class="sectionInner reservationInner">
+      <div class="sectionHeader light">
+        <span class="sectionTag">Book a Table</span>
+        <h2 class="sectionTitle">Reserve Your<br /><em>Supra Experience</em></h2>
+        <p class="sectionDesc">Join us for an unforgettable Georgian feast. Fill in your details below and we'll confirm your reservation within 24 hours.</p>
+      </div>
+
+      <form id="reservationForm" novalidate>
+        <div class="formRow">
+          <div class="formGroup">
+            <label for="resName">Full Name *</label>
+            <input type="text" id="resName" placeholder="Your name" />
+            <span class="formError" id="resNameError">Please enter your name.</span>
+          </div>
+          <div class="formGroup">
+            <label for="resEmail">Email Address *</label>
+            <input type="email" id="resEmail" placeholder="you@email.com" />
+            <span class="formError" id="resEmailError">Please enter a valid email.</span>
+          </div>
+        </div>
+        <div class="formRow">
+          <div class="formGroup">
+            <label for="resDate">Date *</label>
+            <input type="date" id="resDate" />
+            <span class="formError" id="resDateError">Please select a date.</span>
+          </div>
+          <div class="formGroup">
+            <label for="resTime">Time *</label>
+            <select id="resTime">
+              <option value="">Select a time</option>
+              <option>12:00 PM</option>
+              <option>12:30 PM</option>
+              <option>1:00 PM</option>
+              <option>1:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+            </select>
+            <span class="formError" id="resTimeError">Please select a time.</span>
+          </div>
+        </div>
+        <div class="formRow">
+          <div class="formGroup">
+            <label for="resGuests">Number of Guests *</label>
+            <select id="resGuests">
+              <option value="">Select guests</option>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6 Guests</option>
+              <option>7–10 Guests (large party)</option>
+            </select>
+            <span class="formError" id="resGuestsError">Please select guest count.</span>
+          </div>
+          <div class="formGroup">
+            <label for="resNote">Special Requests</label>
+            <input type="text" id="resNote" placeholder="Allergies, occasions, etc." />
+          </div>
+        </div>
+        <button type="submit" id="resSubmit">Confirm Reservation <i class="fas fa-arrow-right"></i></button>
+        <p id="resSuccess">✦ Your reservation has been received! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact">
+    <div class="sectionInner contactInner">
+      <div id="contactInfo">
+        <span class="sectionTag">Find Us</span>
+        <h2 class="sectionTitle">Get in Touch</h2>
+        <div class="contactItem">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Address</h4>
+            <p>14 Rustaveli Avenue, Tbilisi 0108<br />Georgia (საქართველო)</p>
+          </div>
+        </div>
+        <div class="contactItem">
+          <i class="fas fa-phone-alt"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+995 579 05 89 89 </p>
+          </div>
+        </div>
+        <div class="contactItem">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <p>mbrbs72@gmail.com</p>
+          </div>
+        </div>
+        <div class="contactItem">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>Opening Hours</h4>
+            <p>Mon–Fri: 12:00 – 23:00<br />Sat–Sun: 11:00 – 24:00</p>
+          </div>
+        </div>
+      </div>
+
+      <form id="contactForm" novalidate>
+        <h3>Send a Message</h3>
+        <div class="formGroup">
+          <label for="cName">Name *</label>
+          <input type="text" id="cName" placeholder="Your name" />
+          <span class="formError" id="cNameError">Please enter your name.</span>
+        </div>
+        <div class="formGroup">
+          <label for="cEmail">Email *</label>
+          <input type="email" id="cEmail" placeholder="you@email.com" />
+          <span class="formError" id="cEmailError">Please enter a valid email.</span>
+        </div>
+        <div class="formGroup">
+          <label for="cMsg">Message *</label>
+          <textarea id="cMsg" rows="5" placeholder="How can we help you?"></textarea>
+          <span class="formError" id="cMsgError">Please enter a message.</span>
+        </div>
+        <button type="submit" id="cSubmit">Send Message <i class="fas fa-paper-plane"></i></button>
+        <p id="cSuccess">✦ Thank you! We'll reply within 24 hours.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div id="footerTop">
+      <div id="footerLogo">
+        <span id="footerSymbol">✦</span>
+        <div>
+          <span id="footerLogoMain">Sakartvelo</span>
+          <span id="footerLogoSub">K I T C H E N</span>
+        </div>
+      </div>
+      <div id="footerHours">
+        <h4>Opening Hours</h4>
+        <p>Monday – Friday: 12:00 – 23:00</p>
+        <p>Saturday – Sunday: 11:00 – 24:00</p>
+      </div>
+      <div id="footerSocial">
+        <h4>Follow Us</h4>
+        <div id="socialLinks">
+          <a href="#" class="socialIcon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="socialIcon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="socialIcon" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          <a href="#" class="socialIcon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div id="footerBottom">
+      <p>&copy; 2026 Sakartvelo Kitchen. All rights reserved.</p>
+      <p id="footerTagline">Made with ♥ in Tbilisi, Georgia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
